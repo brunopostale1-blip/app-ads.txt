@@ -1,1 +1,1 @@
-# app-ads.txt
+google.com, pub-5371599927468315, DIRECT, f08c47fec0942fa0
